@@ -239,7 +239,6 @@ class MainWindow(
         self.options_scroll = left_scroll
         # The window buttons stay on the queue's header.
         left_header = Adw.HeaderBar(
-            css_classes=["sidebar"],
             decoration_layout="",
             title_widget=Adw.WindowTitle(title="Big Audio Converter"),
         )
