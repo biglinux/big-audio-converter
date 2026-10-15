@@ -2,8 +2,9 @@
 
 .sidebar { background-color: @sidebar_bg_color; }
 .playback-controls { padding: 6px 10px; }
-/* The queue side is one light surface, set apart from the sidebar. */
-.queue-pane { background-color: @window_bg_color; color: @window_fg_color; }
+/* The queue side is the window's own surface, set apart from the sidebar;
+   painting it again would hide the window's translucency. */
+.queue-pane { color: var(--window-fg-color); }
 /* A player stays dark in both themes, in the window's hue; the waveform
    draws on it and flat controls follow currentColor. */
 .playback-panel {
