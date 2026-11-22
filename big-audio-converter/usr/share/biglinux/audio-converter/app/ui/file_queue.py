@@ -39,7 +39,7 @@ def open_containing_folder(widget, path):
         except GLib.Error as exc:
             logger.warning("The containing folder could not be opened: %s", exc.message)
             dialog = Adw.AlertDialog(
-                heading=_("Folder Could not Be Opened"),
+                heading=_("Folder Could Not Be Opened"),
                 body=_("Open your file manager and navigate to: {path}").format(
                     path=os.path.dirname(path)
                 ),

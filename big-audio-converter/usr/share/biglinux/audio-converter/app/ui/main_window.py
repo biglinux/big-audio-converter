@@ -655,7 +655,7 @@ class MainWindow(
         )
         if self._probe_error_dialog is None:
             self._probe_error_dialog = Adw.AlertDialog(
-                heading=_("Some Files Could not Be Added"), body=body
+                heading=_("Some Files Could Not Be Added"), body=body
             )
             self._probe_error_dialog.add_response("ok", _("OK"))
             self._probe_error_dialog.connect(
