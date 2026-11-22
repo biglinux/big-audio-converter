@@ -72,7 +72,7 @@ class SegmentEditor(Adw.Dialog):
         buttons = Gtk.Box(spacing=8, homogeneous=True)
         cancel = Gtk.Button.new_with_mnemonic(_("_Cancel"))
         cancel.connect("clicked", lambda button: owner.close())
-        self.apply_button = Gtk.Button.new_with_mnemonic(_("_Apply"))
+        self.apply_button = Gtk.Button.new_with_mnemonic(_("A_pply"))
         self.apply_button.add_css_class("suggested-action")
         self.apply_button.connect("clicked", lambda button: owner.apply(button))
         buttons.append(cancel)
