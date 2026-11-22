@@ -3,7 +3,7 @@
 What is marked is what is exported, so the pauses go by marking the speech to
 keep and joining it.
 
-The panel is the card of the sidebar's "Remove pauses" row; the row shows how
+The panel is the card of the sidebar's "Remove Pauses" row; the row shows how
 an analysis of a long file goes while the rest of the window stays usable.
 """
 

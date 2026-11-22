@@ -100,7 +100,7 @@ class ConversionSettingsMixin:
 
         # Only FLAC asks it, so it waits in the format's card.
         self.precision_row = Adw.SwitchRow(
-            title=_("Allow conversion to 24-bit PCM"),
+            title=_("Allow Conversion to 24-Bit PCM"),
             subtitle=_(
                 "Only for floating-point audio saved as FLAC. It lowers the precision. WAV keeps the original as it is."
             ),
@@ -142,7 +142,7 @@ class ConversionSettingsMixin:
         # The quality chosen is the one for stereo; on by default, other
         # channel counts get their share of it.
         self.bitrate_channels_row = Adw.SwitchRow(
-            title=_("Adjust to the number of channels"),
+            title=_("Adjust to the Number of Channels"),
             subtitle=_(
                 "The quality above is for stereo. Mono uses half of it, and 5.1 three times as much."
             ),
@@ -231,7 +231,7 @@ class ConversionSettingsMixin:
         # The denoiser mutes what its voice detector does not take for a voice:
         # music, noise and the silence between words.
         voice_only_label = Gtk.Label(
-            label=_("Only voices"),
+            label=_("Only Voices"),
             xalign=0,
             wrap=True,
             max_width_chars=26,
@@ -312,7 +312,7 @@ class ConversionSettingsMixin:
         # Joining decides what the files become; it closes the cuts.
         self.join_row = SwitchRow(
             "media-playlist-consecutive-symbolic",
-            _("Join into one file"),
+            _("Join Into One File"),
             _(
                 "Puts all the files in the queue into one, in the order they appear. It is named after the first file."
             ),
@@ -338,18 +338,18 @@ class ConversionSettingsMixin:
         )
         self.destination_button = Gtk.Button(
             child=self.destination_folder,
-            tooltip_text=_("Choose output folder"),
+            tooltip_text=_("Choose Output Folder"),
             css_classes=["flat"],
             visible=False,
         )
         self.destination_button.update_property(
-            [Gtk.AccessibleProperty.LABEL], [_("Choose output folder")]
+            [Gtk.AccessibleProperty.LABEL], [_("Choose Output Folder")]
         )
         self.destination_button.connect(
             "clicked", weak_callback(self._choose_output_folder)
         )
         # On the right, as in Big Video Converter, in its words.
-        delete_label = Gtk.Label(label=_("Delete original files"))
+        delete_label = Gtk.Label(label=_("Delete Original Files"))
         self.delete_originals_switch = Gtk.Switch(
             active=self._config_bool("delete_originals", False),
             valign=Gtk.Align.CENTER,
@@ -402,7 +402,7 @@ class ConversionSettingsMixin:
         )
         self.normalize_row = SwitchRow(
             "power-profile-balanced-symbolic",
-            _("Standard volume"),
+            _("Standard Volume"),
             _(
                 "Evens out the volume between files, so when you play several in a row none sounds louder or quieter than the others."
             ),
@@ -436,7 +436,7 @@ class ConversionSettingsMixin:
         # The app's own glyph: the player's pause icon read as a Pause button.
         self.pause_row = SettingRow(
             "big-audio-converter-remove-pauses-symbolic",
-            _("Remove pauses"),
+            _("Remove Pauses"),
             _(
                 "Finds the silences between sentences and leaves them out of the saved file."
             ),
@@ -485,7 +485,7 @@ class ConversionSettingsMixin:
             self._choose_output_folder()
 
     def _choose_output_folder(self, *_args):
-        dialog = Gtk.FileDialog(title=_("Choose output folder"))
+        dialog = Gtk.FileDialog(title=_("Choose Output Folder"))
         dialog.select_folder(
             self, self._dialog_cancellable, self._output_folder_selected
         )

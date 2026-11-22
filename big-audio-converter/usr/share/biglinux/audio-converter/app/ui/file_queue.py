@@ -39,7 +39,7 @@ def open_containing_folder(widget, path):
         except GLib.Error as exc:
             logger.warning("The containing folder could not be opened: %s", exc.message)
             dialog = Adw.AlertDialog(
-                heading=_("Folder could not be opened"),
+                heading=_("Folder Could not Be Opened"),
                 body=_("Open your file manager and navigate to: {path}").format(
                     path=os.path.dirname(path)
                 ),
@@ -76,7 +76,7 @@ def _result_details(item):
             box.append(Gtk.Label(label=text, wrap=True, xalign=0, max_width_chars=50))
     technical = "\n\n".join((*item.notes, item.details[-16384:])).strip()
     if technical:
-        details = Gtk.Expander(label=_("Technical details"))
+        details = Gtk.Expander(label=_("Technical Details"))
         details.set_child(
             Gtk.ScrolledWindow(
                 child=Gtk.Label(
@@ -377,7 +377,7 @@ class FileQueue(Gtk.Box):
 
         empty = Adw.StatusPage(
             icon_name="big-audio-converter",
-            title=_("Add audio or video files"),
+            title=_("Add Audio or Video Files"),
             # How to begin first; the button is named as the header shows it.
             description=_("Drag files here or use {button}.").format(
                 button=_("Add Files")
