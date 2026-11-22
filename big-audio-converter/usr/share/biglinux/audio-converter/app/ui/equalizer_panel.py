@@ -133,7 +133,7 @@ class EqualizerPanel(Gtk.Box):
         self.preset_dropdown = Gtk.DropDown.new_from_strings(dropdown_labels)
         self.preset_dropdown.update_property(
             [Gtk.AccessibleProperty.LABEL],
-            [_("Equalizer preset")],
+            [_("Equalizer profile")],
         )
         self._preset_dropdown_handler = self.preset_dropdown.connect(
             "notify::selected", weak_callback(self._on_preset_changed)

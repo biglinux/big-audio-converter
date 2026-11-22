@@ -216,10 +216,14 @@ class ConversionSettingsMixin:
         )
         # DeepFilterNet3 and DPDFNet-2, named by what the choice changes.
         self.noise_model = Adw.ToggleGroup(homogeneous=True, hexpand=True)
-        for label in (_("Faster"), _("Better, slower")):
+        for label in (
+            gettext.pgettext("noise filter quality", "Light"),
+            _("High quality"),
+        ):
             self.noise_model.add(Adw.Toggle(label=label))
         self.noise_model.update_property(
-            [Gtk.AccessibleProperty.LABEL], [_("Cleaning quality")]
+            [Gtk.AccessibleProperty.LABEL],
+            [gettext.pgettext("noise filter quality", "Quality")],
         )
         self.noise_model.connect(
             "notify::active", weak_callback(self._on_noise_model_changed)
@@ -227,7 +231,7 @@ class ConversionSettingsMixin:
         # The denoiser mutes what its voice detector does not take for a voice:
         # music, noise and the silence between words.
         voice_only_label = Gtk.Label(
-            label=_("Audio only when a voice is detected"),
+            label=_("Only voices"),
             xalign=0,
             wrap=True,
             max_width_chars=26,

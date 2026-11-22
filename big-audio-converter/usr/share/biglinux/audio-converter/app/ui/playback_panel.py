@@ -55,7 +55,7 @@ class PlaybackPanelMixin:
             adjust,
             "voice",
             "audio-input-microphone-symbolic",
-            _("Clean voice"),
+            _("Clearer voice"),
             self.noise_adjustment,
             (),
             side=self._voice_settings(),
@@ -293,7 +293,11 @@ class PlaybackPanelMixin:
             margin_bottom=10,
         )
         settings.append(
-            Gtk.Label(label=_("Cleaning quality"), xalign=0, css_classes=["heading"])
+            Gtk.Label(
+                label=gettext.pgettext("noise filter quality", "Quality"),
+                xalign=0,
+                css_classes=["heading"],
+            )
         )
         settings.append(self.noise_model)
         settings.append(self.noise_status)
