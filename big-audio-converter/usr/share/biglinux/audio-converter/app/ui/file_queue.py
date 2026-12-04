@@ -570,9 +570,7 @@ class FileQueue(Gtk.Box):
             if not file_path or "\0" in file_path:
                 raise MediaError(_("Choose a valid local media file."))
             path = os.path.abspath(os.fspath(file_path))
-            if path in self.files or any(
-                m["source_video"] == path for m in self.track_metadata.values()
-            ):
+            if self._queued(path):
                 return False
             token = self._probes.request(path, self._probe_ready)
             self._pending_probes[path] = token
@@ -586,6 +584,15 @@ class FileQueue(Gtk.Box):
         except (MediaError, OSError, TypeError, ValueError) as exc:
             self._probe_failed(str(file_path), str(exc))
             return False
+
+    def _queued(self, path):
+        return path in self.files or any(
+            m["source_video"] == path for m in self.track_metadata.values()
+        )
+
+    def holds(self, path):
+        """True while ``path`` or its tracks are queued or wait to be added."""
+        return path in self._imports or self._queued(path)
 
     def add_files(self, paths):
         """Build rows in small GTK work slices; queue inspection stays bounded."""

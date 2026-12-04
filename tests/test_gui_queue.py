@@ -457,37 +457,37 @@ def test_skip_trash_menu_deletes_from_row(window, audio):
     assert (set(trash.iterdir()) if trash.is_dir() else set()) == before
 
 
-def test_handed_segments_are_kept_whatever_the_cut_mode(window, audio, monkeypatch):
+def hand_over(window, argument, monkeypatch):
+    """Run the command line a player sends: one file and the cuts to keep."""
     from gi.repository import Gio, GLib
 
-    app = window.get_application()
-    window.set_removes_marked(True)
     line = Gio.ApplicationCommandLine(
-        arguments=GLib.Variant(
-            "aay", [b"big-audio-converter\0", str(audio).encode() + b"\0"]
-        ),
+        arguments=GLib.Variant("aay", [b"big-audio-converter\0", argument + b"\0"]),
     )
     options = GLib.VariantDict.new(None)
     options.insert_value("segments", GLib.Variant("s", "0.5-1.5"))
     monkeypatch.setattr(line, "get_options_dict", lambda: options)
+    return window.get_application().do_command_line(line)
 
-    assert app.do_command_line(line) == 0
+
+def test_handed_segments_are_kept_whatever_the_cut_mode(window, audio, monkeypatch):
+    window.set_removes_marked(True)
+    assert hand_over(window, str(audio).encode(), monkeypatch) == 0
     assert not window.removes_marked()
 
 
 def test_refused_handoff_keeps_the_cut_mode(window, monkeypatch):
-    from gi.repository import Gio, GLib
-
-    app = window.get_application()
     window.set_removes_marked(True)
-    line = Gio.ApplicationCommandLine(
-        arguments=GLib.Variant(
-            "aay", [b"big-audio-converter\0", b"bac-test://host/a.wav\0"]
-        ),
-    )
-    options = GLib.VariantDict.new(None)
-    options.insert_value("segments", GLib.Variant("s", "0.5-1.5"))
-    monkeypatch.setattr(line, "get_options_dict", lambda: options)
-
-    assert app.do_command_line(line) == 0
+    assert hand_over(window, b"bac-test://host/a.wav", monkeypatch) == 0
     assert window.removes_marked()
+
+
+def test_full_queue_handoff_keeps_the_cut_mode(window, audio, monkeypatch):
+    window.set_removes_marked(True)
+    full = [f"/queued/{number}.wav" for number in range(10000)]
+    with monkeypatch.context() as patch:
+        patch.setattr(window.file_queue, "files", full)
+        assert hand_over(window, str(audio).encode(), monkeypatch) == 0
+    assert [path for path, _ in window._test_errors] == [str(audio)]
+    assert window.removes_marked()
+    assert str(audio) not in window.file_markers
