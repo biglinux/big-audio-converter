@@ -25,8 +25,12 @@ os.environ["LANGUAGE"] = "C"
 DATA_HOME = tempfile.mkdtemp(prefix="bac-test-data-")
 atexit.register(shutil.rmtree, DATA_HOME, True)
 os.environ["XDG_DATA_HOME"] = DATA_HOME
+# GLib uses that Trash only for a file on the same device as $HOME, so the home
+# goes beside tmp_path: a CI home mounted elsewhere would refuse every move.
+os.environ["HOME"] = DATA_HOME
 # Read once here, so a fixture that later points XDG_DATA_HOME at its own
 # home cannot move the Trash out from under the tests that check it.
+GLib.get_home_dir()
 GLib.get_user_data_dir()
 
 APPLICATION_ROOT = (

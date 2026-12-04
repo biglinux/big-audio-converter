@@ -112,9 +112,20 @@ class Application(Adw.Application):
             self.activate()
             return 0
         self.do_open(files, len(files), "")
-        paths = [file.get_path() for file in files if file.get_path()]
+        if segments is None:
+            return 0
         win = self._main_window
-        if segments is not None and win is not None:
+        # A file the queue refused takes no cuts and leaves the cut mode alone.
+        paths = [
+            path
+            for file in files
+            if (path := file.get_path()) and win.file_queue.holds(path)
+        ]
+        if paths:
+            # The option names the cuts to keep, whatever an open window was
+            # set to do with its own marks; set before the marks arrive, so
+            # selection playback sees both at once.
+            win.set_removes_marked(False)
             tracks = win.file_queue.track_metadata
             for path in paths:
                 # A multi-track file already queued is listed as its tracks;

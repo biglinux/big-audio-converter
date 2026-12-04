@@ -83,7 +83,7 @@ msgid "The output codec requires resampling from {rate} Hz to {final_rate} Hz."
 msgstr "A kimeneti kodek {rate} Hz-ről {final_rate} Hz-re történő újramintavételezést igényel."
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:353
-msgid "Raising the volume may distort. Turn on Standard volume or lower the volume."
+msgid "Raising the volume may distort. Turn on Standard Volume or lower the volume."
 msgstr "A hangerő növelése torzíthat. Kapcsolja be a Normál hangerő beállítást, vagy csökkentse a hangerőt."
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:359
@@ -279,7 +279,7 @@ msgid "Select a supported noise reduction mode."
 msgstr "Válasszon támogatott zajcsökkentési módot."
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:181
-msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow conversion to 24-bit PCM under Format."
+msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow Conversion to 24-Bit PCM under Format."
 msgstr "A FLAC nem tudja megőrizni ezt a PCM-ábrázolást. Válassza a WAV formátumot, vagy kapcsolja be az „Átalakítás engedélyezése 24 bites PCM-re” beállítást a „Formátum” részben."
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:206
@@ -413,7 +413,7 @@ msgstr[0] "{count} fájl átalakítása nem sikerült"
 #: usr/share/biglinux/audio-converter/app/ui/batch_runner.py:139
 #: usr/share/biglinux/audio-converter/app/ui/pause_panel.py:83
 msgid "Try Again"
-msgstr "Újra"
+msgstr "Újrapróbálás"
 
 #: usr/share/biglinux/audio-converter/app/ui/batch_runner.py:142
 #, python-brace-format
@@ -451,7 +451,7 @@ msgid "{quality}, about {size} MB per minute"
 msgstr "{quality}, percenként kb. {size} MB"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:92
-msgid "Allow conversion to 24-bit PCM"
+msgid "Allow Conversion to 24-Bit PCM"
 msgstr "Átalakítás engedélyezése 24 bites PCM-re"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:116
@@ -502,16 +502,18 @@ msgstr "Minőség"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:195
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:386
-msgid "Cleaning quality"
-msgstr "Tisztítás minősége"
+msgctxt "noise filter quality"
+msgid "Quality"
+msgstr "Minőség"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Better, slower"
-msgstr "Jobb, lassabb"
+msgid "High quality"
+msgstr "Magas minőség"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Faster"
-msgstr "Gyorsabb"
+msgctxt "noise filter quality"
+msgid "Light"
+msgstr "Könnyű"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:208
 msgid "Segments"
@@ -550,7 +552,7 @@ msgid "Separate files"
 msgstr "Külön fájlok"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:236
-msgid "Join into one file"
+msgid "Join Into One File"
 msgstr "Egyesítés egy fájlba"
 
 # File: big-video-converter/big-video-converter/usr/share/big-video-
@@ -572,7 +574,7 @@ msgstr "Mentés helye"
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:261
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:266
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:381
-msgid "Choose output folder"
+msgid "Choose Output Folder"
 msgstr "Kimeneti mappa kiválasztása"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:283
@@ -582,7 +584,7 @@ msgstr "Csatornák"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:285
 msgid "Mono"
-msgstr "Monó"
+msgstr "Mono"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:285
 msgid "Stereo"
@@ -594,7 +596,7 @@ msgid "Sample rate"
 msgstr "Mintavételi frekvencia"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:304
-msgid "Standard volume"
+msgid "Standard Volume"
 msgstr "Normál hangerő"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:312
@@ -620,7 +622,7 @@ msgid "Strong"
 msgstr "Erős"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:334
-msgid "Remove pauses"
+msgid "Remove Pauses"
 msgstr "Szünetek eltávolítása"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:339
@@ -651,7 +653,7 @@ msgstr "Veszteségmentes"
 #: usr/share/biglinux/audio-converter/app/ui/pause_panel.py:178
 #, python-brace-format
 msgid "Unavailable: install {package}"
-msgstr "Nem érhető el: telepítse a(z) {package} csomagot"
+msgstr "Nem érhető el: telepítse a következőt: {package}"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:657
 msgid "Mark a segment on the waveform first."
@@ -732,7 +734,7 @@ msgstr "Több fényesség"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:69
 msgid "Soften 'S' (De-esser)"
-msgstr "Sziszegéscsökkentés (de-esser)"
+msgstr "Lágyítsa az 'S'-t (De-esser)"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:73
 msgid "Remove Rumble"
@@ -753,8 +755,8 @@ msgid "Equalizer"
 msgstr "Hangszínszabályzó"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:136
-msgid "Equalizer preset"
-msgstr "Hangszínszabályzó-előbeállítás"
+msgid "Equalizer profile"
+msgstr "Hangszínszabályzó-profil"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:149
 msgid "Close equalizer"
@@ -775,7 +777,7 @@ msgstr "Ismeretlen"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_info.py:115
 msgid "Duration"
-msgstr "Időtartam"
+msgstr "Hossz"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_info.py:124
 msgid "Bitrate"
@@ -820,7 +822,7 @@ msgid "Metadata Tags"
 msgstr "Metaadatcímkék"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:40
-msgid "Folder could not be opened"
+msgid "Folder Could Not Be Opened"
 msgstr "A mappa nem nyitható meg"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:41
@@ -846,7 +848,7 @@ msgid "Cancelled"
 msgstr "Megszakítva"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:75
-msgid "Technical details"
+msgid "Technical Details"
 msgstr "Technikai részletek"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:170
@@ -892,7 +894,7 @@ msgid_plural "{count} segments"
 msgstr[0] "{count} szakasz"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:396
-msgid "Add audio or video files"
+msgid "Add Audio or Video Files"
 msgstr "Hang- vagy videofájlok hozzáadása"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:398
@@ -978,7 +980,7 @@ msgid "Settings could not be read and were reset"
 msgstr "A beállításokat nem sikerült beolvasni, ezért visszaálltak az alapértékre"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:196
-msgid "Drop to add"
+msgid "Drop to Add"
 msgstr "Ejtse ide a hozzáadáshoz"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:253
@@ -986,15 +988,12 @@ msgstr "Ejtse ide a hozzáadáshoz"
 msgid "Show settings"
 msgstr "Beállítások megjelenítése"
 
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
-msgid "Clear queue"
-msgstr "Sor ürítése"
-
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:311
-msgid "Show help on hover"
+msgid "Show Help on Hover"
 msgstr "Súgó megjelenítése rámutatáskor"
 
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:313
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1148
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1154
@@ -1022,8 +1021,8 @@ msgid "Speed"
 msgstr "Sebesség"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:392
-msgid "Clean voice"
-msgstr "Beszéd tisztítása"
+msgid "Clearer Voice"
+msgstr "Érthetőbb beszéd"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:404
 msgid "Adjusted"
@@ -1034,7 +1033,7 @@ msgid "Listen with or without adjustments"
 msgstr "Hallgatás módosításokkal vagy anélkül"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:418
-msgid "Selection only"
+msgid "Selection Only"
 msgstr "Csak a kijelölés"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:429
@@ -1042,11 +1041,11 @@ msgid "Play only selected area"
 msgstr "Csak a kijelölt terület lejátszása"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:447
-msgid "Reset zoom"
+msgid "Reset Zoom"
 msgstr "Nagyítás visszaállítása"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:487
-msgid "Play the next file automatically"
+msgid "Play the Next File Automatically"
 msgstr "A következő fájl automatikus lejátszása"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:503
@@ -1054,7 +1053,7 @@ msgid "Playback"
 msgstr "Lejátszás"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
-msgid "Audio output"
+msgid "Audio Output"
 msgstr "Hangkimenet"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
@@ -1130,7 +1129,7 @@ msgid "Other valid files remain in the queue. Check these files and add them aga
 msgstr "A többi érvényes fájl a sorban marad. Ellenőrizze ezeket a fájlokat, és adja hozzá őket újra."
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1080
-msgid "Some files could not be added"
+msgid "Some Files Could Not Be Added"
 msgstr "Néhány fájlt nem sikerült hozzáadni"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1096
@@ -1291,7 +1290,7 @@ msgid "_Cancel"
 msgstr "_Mégse"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:75
-msgid "_Apply"
+msgid "A_pply"
 msgstr "_Alkalmaz"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:101
@@ -1473,7 +1472,7 @@ msgid "Zoom"
 msgstr "Nagyítás"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:147
-msgid "Adjust to the number of channels"
+msgid "Adjust to the Number of Channels"
 msgstr "Igazítás a csatornák számához"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:149
@@ -1513,7 +1512,7 @@ msgid "The original could not be moved to the Trash and was kept."
 msgstr "Az eredetit nem sikerült a Kukába helyezni, ezért megmaradt."
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:351
-msgid "Delete original files"
+msgid "Delete Original Files"
 msgstr "Eredeti fájlok törlése"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:946
@@ -1607,8 +1606,8 @@ msgstr "Az érzékeny beállítás megtartja a halk vagy szokatlan hangú beszé
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:263 usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:267 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:108 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:112
 msgid "Voice detection"
-msgstr "Beszédészlelés"
+msgstr "Hangérzékelés"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:232
-msgid "Audio only when a voice is detected"
-msgstr "Hang csak beszéd észlelésekor"
+msgid "Only Voices"
+msgstr "Csak beszéd"

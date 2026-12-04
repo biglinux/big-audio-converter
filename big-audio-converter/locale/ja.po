@@ -83,7 +83,7 @@ msgid "The output codec requires resampling from {rate} Hz to {final_rate} Hz."
 msgstr "出力コーデックでは {rate} Hz から {final_rate} Hz へのリサンプリングが必要です。"
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:353
-msgid "Raising the volume may distort. Turn on Standard volume or lower the volume."
+msgid "Raising the volume may distort. Turn on Standard Volume or lower the volume."
 msgstr "音量を上げると音割れすることがあります。「標準の音量」をオンにするか、音量を下げてください。"
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:359
@@ -279,8 +279,8 @@ msgid "Select a supported noise reduction mode."
 msgstr "対応しているノイズ低減モードを選んでください。"
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:181
-msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow conversion to 24-bit PCM under Format."
-msgstr "FLAC ではこの PCM 表現を保持できません。WAV を選ぶか、「形式」で「24 ビット PCM への変換を許可」をオンにしてください。"
+msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow Conversion to 24-Bit PCM under Format."
+msgstr "FLAC ではこの PCM 表現を保持できません。WAV を選ぶか、「フォーマット」で「24 ビット PCM への変換を許可」をオンにしてください。"
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:206
 msgid "The selected bitrate is not supported by this output profile."
@@ -451,13 +451,13 @@ msgid "{quality}, about {size} MB per minute"
 msgstr "{quality}、1 分あたり約 {size} MB"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:92
-msgid "Allow conversion to 24-bit PCM"
+msgid "Allow Conversion to 24-Bit PCM"
 msgstr "24 ビット PCM への変換を許可"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:116
 #: usr/share/biglinux/audio-converter/app/ui/file_info.py:119
 msgid "Format"
-msgstr "形式"
+msgstr "フォーマット"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:119
 msgid "MP3 — plays everywhere"
@@ -502,16 +502,18 @@ msgstr "音質"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:195
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:386
-msgid "Cleaning quality"
-msgstr "ノイズ除去の品質"
+msgctxt "noise filter quality"
+msgid "Quality"
+msgstr "品質"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Better, slower"
-msgstr "高品質（低速）"
+msgid "High quality"
+msgstr "高品質"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Faster"
-msgstr "高速"
+msgctxt "noise filter quality"
+msgid "Light"
+msgstr "軽量"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:208
 msgid "Segments"
@@ -550,7 +552,7 @@ msgid "Separate files"
 msgstr "個別のファイル"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:236
-msgid "Join into one file"
+msgid "Join Into One File"
 msgstr "1 つのファイルに結合"
 
 # File: big-video-converter/big-video-converter/usr/share/big-video-
@@ -572,7 +574,7 @@ msgstr "保存先"
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:261
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:266
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:381
-msgid "Choose output folder"
+msgid "Choose Output Folder"
 msgstr "出力フォルダーを選択"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:283
@@ -594,7 +596,7 @@ msgid "Sample rate"
 msgstr "サンプルレート"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:304
-msgid "Standard volume"
+msgid "Standard Volume"
 msgstr "標準の音量"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:312
@@ -620,7 +622,7 @@ msgid "Strong"
 msgstr "強"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:334
-msgid "Remove pauses"
+msgid "Remove Pauses"
 msgstr "間を削除"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:339
@@ -651,7 +653,7 @@ msgstr "ロスレス"
 #: usr/share/biglinux/audio-converter/app/ui/pause_panel.py:178
 #, python-brace-format
 msgid "Unavailable: install {package}"
-msgstr "利用不可：{package} をインストールしてください"
+msgstr "利用できません: {package} をインストールしてください"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:657
 msgid "Mark a segment on the waveform first."
@@ -732,7 +734,7 @@ msgstr "明るさを強調"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:69
 msgid "Soften 'S' (De-esser)"
-msgstr "歯擦音を抑える（ディエッサー）"
+msgstr "「S」音を和らげる（ディエッサー）"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:73
 msgid "Remove Rumble"
@@ -753,8 +755,8 @@ msgid "Equalizer"
 msgstr "イコライザー"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:136
-msgid "Equalizer preset"
-msgstr "イコライザープリセット"
+msgid "Equalizer profile"
+msgstr "イコライザープロファイル"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:149
 msgid "Close equalizer"
@@ -820,7 +822,7 @@ msgid "Metadata Tags"
 msgstr "メタデータタグ"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:40
-msgid "Folder could not be opened"
+msgid "Folder Could Not Be Opened"
 msgstr "フォルダーを開けませんでした"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:41
@@ -846,7 +848,7 @@ msgid "Cancelled"
 msgstr "キャンセル済み"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:75
-msgid "Technical details"
+msgid "Technical Details"
 msgstr "技術的な詳細"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:170
@@ -892,7 +894,7 @@ msgid_plural "{count} segments"
 msgstr[0] "{count} 区間"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:396
-msgid "Add audio or video files"
+msgid "Add Audio or Video Files"
 msgstr "音声または動画ファイルを追加"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:398
@@ -978,7 +980,7 @@ msgid "Settings could not be read and were reset"
 msgstr "設定を読み込めなかったため、初期設定に戻しました"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:196
-msgid "Drop to add"
+msgid "Drop to Add"
 msgstr "ドロップして追加"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:253
@@ -986,15 +988,12 @@ msgstr "ドロップして追加"
 msgid "Show settings"
 msgstr "設定を表示"
 
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
-msgid "Clear queue"
-msgstr "キューを空にする"
-
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:311
-msgid "Show help on hover"
+msgid "Show Help on Hover"
 msgstr "マウスを重ねるとヘルプを表示"
 
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:313
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1148
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1154
@@ -1022,8 +1021,8 @@ msgid "Speed"
 msgstr "速度"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:392
-msgid "Clean voice"
-msgstr "声のノイズ除去"
+msgid "Clearer Voice"
+msgstr "声をはっきり"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:404
 msgid "Adjusted"
@@ -1034,7 +1033,7 @@ msgid "Listen with or without adjustments"
 msgstr "調整あり・なしで聴く"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:418
-msgid "Selection only"
+msgid "Selection Only"
 msgstr "選択範囲のみ"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:429
@@ -1042,11 +1041,11 @@ msgid "Play only selected area"
 msgstr "選択範囲のみを再生"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:447
-msgid "Reset zoom"
+msgid "Reset Zoom"
 msgstr "ズームをリセット"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:487
-msgid "Play the next file automatically"
+msgid "Play the Next File Automatically"
 msgstr "次のファイルを自動再生"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:503
@@ -1054,7 +1053,7 @@ msgid "Playback"
 msgstr "再生"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
-msgid "Audio output"
+msgid "Audio Output"
 msgstr "音声出力"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
@@ -1130,7 +1129,7 @@ msgid "Other valid files remain in the queue. Check these files and add them aga
 msgstr "他の有効なファイルはキューに残ります。これらのファイルを確認して、もう一度追加してください。"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1080
-msgid "Some files could not be added"
+msgid "Some Files Could Not Be Added"
 msgstr "一部のファイルを追加できませんでした"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1096
@@ -1291,16 +1290,16 @@ msgid "_Cancel"
 msgstr "キャンセル(_C)"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:75
-msgid "_Apply"
+msgid "A_pply"
 msgstr "適用(_P)"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:101
 msgid "Start (seconds)"
-msgstr "開始（秒）"
+msgstr "開始 (秒)"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:103
 msgid "End (seconds)"
-msgstr "終了（秒）"
+msgstr "終了 (秒)"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:111
 msgid "Move segment up"
@@ -1473,7 +1472,7 @@ msgid "Zoom"
 msgstr "ズーム"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:147
-msgid "Adjust to the number of channels"
+msgid "Adjust to the Number of Channels"
 msgstr "チャンネル数に合わせて調整"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:149
@@ -1513,7 +1512,7 @@ msgid "The original could not be moved to the Trash and was kept."
 msgstr "元のファイルをゴミ箱に移動できなかったため、保持されました。"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:351
-msgid "Delete original files"
+msgid "Delete Original Files"
 msgstr "元のファイルを削除する"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:946
@@ -1607,8 +1606,8 @@ msgstr "敏感にすると小さな声や独特な声も残りますが、ノイ
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:263 usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:267 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:108 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:112
 msgid "Voice detection"
-msgstr "声の検出"
+msgstr "音声検出"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:232
-msgid "Audio only when a voice is detected"
-msgstr "声を検出したときだけ音を出す"
+msgid "Only Voices"
+msgstr "声のみ"

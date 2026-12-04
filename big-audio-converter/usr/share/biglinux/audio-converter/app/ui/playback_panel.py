@@ -55,7 +55,7 @@ class PlaybackPanelMixin:
             adjust,
             "voice",
             "audio-input-microphone-symbolic",
-            _("Clean voice"),
+            _("Clearer Voice"),
             self.noise_adjustment,
             (),
             side=self._voice_settings(),
@@ -92,7 +92,7 @@ class PlaybackPanelMixin:
 
         # Plays only the marked parts.
         self.selection_content = Adw.ButtonContent(
-            icon_name="selection-mode-symbolic", label=_("Selection only")
+            icon_name="selection-mode-symbolic", label=_("Selection Only")
         )
         self.play_selection_switch = Gtk.ToggleButton(child=self.selection_content)
         self.play_selection_switch.add_css_class("flat")
@@ -117,7 +117,7 @@ class PlaybackPanelMixin:
             "value-changed", weak_callback(self._on_zoom_slider_changed)
         )
         self.zoom_reset_button = Gtk.Button(
-            label=_("Reset zoom"), css_classes=["flat"], sensitive=False
+            label=_("Reset Zoom"), css_classes=["flat"], sensitive=False
         )
         self.zoom_reset_button.connect(
             "clicked", lambda _b: owner.visualizer.reset_zoom()
@@ -293,7 +293,11 @@ class PlaybackPanelMixin:
             margin_bottom=10,
         )
         settings.append(
-            Gtk.Label(label=_("Cleaning quality"), xalign=0, css_classes=["heading"])
+            Gtk.Label(
+                label=gettext.pgettext("noise filter quality", "Quality"),
+                xalign=0,
+                css_classes=["heading"],
+            )
         )
         settings.append(self.noise_model)
         settings.append(self.noise_status)
@@ -474,8 +478,8 @@ class PlaybackPanelMixin:
         self._refresh_audio_outputs()
         self.player.devices_callback = weak_callback(self._refresh_audio_outputs)
         section = Gio.Menu()
-        section.append(_("Play the next file automatically"), "win.auto-advance")
-        section.append_submenu(_("Audio output"), self.audio_output_menu)
+        section.append(_("Play the Next File Automatically"), "win.auto-advance")
+        section.append_submenu(_("Audio Output"), self.audio_output_menu)
         return section
 
     def _on_auto_advance_changed(self, action, value):

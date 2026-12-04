@@ -189,7 +189,7 @@ def codec_args(settings, channels=None, stream=None):
             if not settings.get("allow_precision_reduction"):
                 raise MediaError(
                     gettext.gettext(
-                        "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow conversion to 24-bit PCM under Format."
+                        "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow Conversion to 24-Bit PCM under Format."
                     )
                 )
             bits = 24

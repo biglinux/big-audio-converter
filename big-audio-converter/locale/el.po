@@ -83,7 +83,7 @@ msgid "The output codec requires resampling from {rate} Hz to {final_rate} Hz."
 msgstr "Ο κωδικοποιητής εξόδου απαιτεί επαναδειγματοληψία από {rate} Hz σε {final_rate} Hz."
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:353
-msgid "Raising the volume may distort. Turn on Standard volume or lower the volume."
+msgid "Raising the volume may distort. Turn on Standard Volume or lower the volume."
 msgstr "Η αύξηση της έντασης μπορεί να προκαλέσει παραμόρφωση. Ενεργοποιήστε την «Τυπική ένταση» ή χαμηλώστε την ένταση."
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:359
@@ -279,7 +279,7 @@ msgid "Select a supported noise reduction mode."
 msgstr "Επιλέξτε μια υποστηριζόμενη λειτουργία μείωσης θορύβου."
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:181
-msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow conversion to 24-bit PCM under Format."
+msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow Conversion to 24-Bit PCM under Format."
 msgstr "Το FLAC δεν μπορεί να διατηρήσει αυτή την αναπαράσταση PCM. Επιλέξτε WAV ή ενεργοποιήστε το «Να επιτρέπεται η μετατροπή σε PCM 24 bit» στη «Μορφή»."
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:206
@@ -453,7 +453,7 @@ msgid "{quality}, about {size} MB per minute"
 msgstr "{quality}, περίπου {size} MB ανά λεπτό"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:92
-msgid "Allow conversion to 24-bit PCM"
+msgid "Allow Conversion to 24-Bit PCM"
 msgstr "Να επιτρέπεται η μετατροπή σε PCM 24 bit"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:116
@@ -504,16 +504,18 @@ msgstr "Ποιότητα"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:195
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:386
-msgid "Cleaning quality"
-msgstr "Ποιότητα καθαρισμού"
+msgctxt "noise filter quality"
+msgid "Quality"
+msgstr "Ποιότητα"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Better, slower"
-msgstr "Καλύτερα, πιο αργά"
+msgid "High quality"
+msgstr "Υψηλή ποιότητα"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Faster"
-msgstr "Ταχύτερα"
+msgctxt "noise filter quality"
+msgid "Light"
+msgstr "Ελαφρύ"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:208
 msgid "Segments"
@@ -552,7 +554,7 @@ msgid "Separate files"
 msgstr "Ξεχωριστά αρχεία"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:236
-msgid "Join into one file"
+msgid "Join Into One File"
 msgstr "Ένωση σε ένα αρχείο"
 
 # File: big-video-converter/big-video-converter/usr/share/big-video-
@@ -574,7 +576,7 @@ msgstr "Αποθήκευση σε"
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:261
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:266
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:381
-msgid "Choose output folder"
+msgid "Choose Output Folder"
 msgstr "Επιλογή φακέλου εξόδου"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:283
@@ -584,11 +586,11 @@ msgstr "Κανάλια"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:285
 msgid "Mono"
-msgstr "Μονοφωνικά"
+msgstr "Μονοφωνικό"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:285
 msgid "Stereo"
-msgstr "Στερεοφωνικά"
+msgstr "Στερεοφωνικό"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:295
 #: usr/share/biglinux/audio-converter/app/ui/file_info.py:128
@@ -596,7 +598,7 @@ msgid "Sample rate"
 msgstr "Ρυθμός δειγματοληψίας"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:304
-msgid "Standard volume"
+msgid "Standard Volume"
 msgstr "Τυπική ένταση"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:312
@@ -622,7 +624,7 @@ msgid "Strong"
 msgstr "Ισχυρή"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:334
-msgid "Remove pauses"
+msgid "Remove Pauses"
 msgstr "Αφαίρεση παύσεων"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:339
@@ -736,7 +738,7 @@ msgstr "Περισσότερη λαμπρότητα"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:69
 msgid "Soften 'S' (De-esser)"
-msgstr "Ήπια συριστικά σύμφωνα (de-esser)"
+msgstr "Μαλάκωμα 'S' (De-esser)"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:73
 msgid "Remove Rumble"
@@ -757,8 +759,8 @@ msgid "Equalizer"
 msgstr "Ισοσταθμιστής"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:136
-msgid "Equalizer preset"
-msgstr "Προρύθμιση ισοσταθμιστή"
+msgid "Equalizer profile"
+msgstr "Προφίλ ισοσταθμιστή"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:149
 msgid "Close equalizer"
@@ -783,7 +785,7 @@ msgstr "Διάρκεια"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_info.py:124
 msgid "Bitrate"
-msgstr "Ρυθμός μετάδοσης bit"
+msgstr "Ρυθμός bit"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_info.py:137
 msgid "Bit Depth"
@@ -824,7 +826,7 @@ msgid "Metadata Tags"
 msgstr "Ετικέτες μεταδεδομένων"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:40
-msgid "Folder could not be opened"
+msgid "Folder Could Not Be Opened"
 msgstr "Δεν ήταν δυνατό το άνοιγμα του φακέλου"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:41
@@ -850,7 +852,7 @@ msgid "Cancelled"
 msgstr "Ακυρώθηκε"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:75
-msgid "Technical details"
+msgid "Technical Details"
 msgstr "Τεχνικές λεπτομέρειες"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:170
@@ -897,7 +899,7 @@ msgstr[0] "{count} τμήμα"
 msgstr[1] "{count} τμήματα"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:396
-msgid "Add audio or video files"
+msgid "Add Audio or Video Files"
 msgstr "Προσθήκη αρχείων ήχου ή βίντεο"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:398
@@ -983,7 +985,7 @@ msgid "Settings could not be read and were reset"
 msgstr "Δεν ήταν δυνατή η ανάγνωση των ρυθμίσεων και έγινε επαναφορά τους"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:196
-msgid "Drop to add"
+msgid "Drop to Add"
 msgstr "Αφήστε για προσθήκη"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:253
@@ -991,15 +993,12 @@ msgstr "Αφήστε για προσθήκη"
 msgid "Show settings"
 msgstr "Εμφάνιση ρυθμίσεων"
 
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
-msgid "Clear queue"
-msgstr "Εκκαθάριση ουράς"
-
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:311
-msgid "Show help on hover"
+msgid "Show Help on Hover"
 msgstr "Εμφάνιση βοήθειας κατά την κατάδειξη"
 
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:313
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1148
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1154
@@ -1012,7 +1011,7 @@ msgstr "Επαναφορά όλων των ρυθμίσεων…"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:317
 msgid "About"
-msgstr "Σχετικά"
+msgstr "Πληροφορίες"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:322
 msgid "Main menu"
@@ -1027,8 +1026,8 @@ msgid "Speed"
 msgstr "Ταχύτητα"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:392
-msgid "Clean voice"
-msgstr "Καθαρισμός φωνής"
+msgid "Clearer Voice"
+msgstr "Πιο καθαρή φωνή"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:404
 msgid "Adjusted"
@@ -1039,7 +1038,7 @@ msgid "Listen with or without adjustments"
 msgstr "Ακρόαση με ή χωρίς προσαρμογές"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:418
-msgid "Selection only"
+msgid "Selection Only"
 msgstr "Μόνο η επιλογή"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:429
@@ -1047,11 +1046,11 @@ msgid "Play only selected area"
 msgstr "Αναπαραγωγή μόνο της επιλεγμένης περιοχής"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:447
-msgid "Reset zoom"
+msgid "Reset Zoom"
 msgstr "Επαναφορά εστίασης"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:487
-msgid "Play the next file automatically"
+msgid "Play the Next File Automatically"
 msgstr "Αυτόματη αναπαραγωγή του επόμενου αρχείου"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:503
@@ -1059,7 +1058,7 @@ msgid "Playback"
 msgstr "Αναπαραγωγή"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
-msgid "Audio output"
+msgid "Audio Output"
 msgstr "Έξοδος ήχου"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
@@ -1138,7 +1137,7 @@ msgid "Other valid files remain in the queue. Check these files and add them aga
 msgstr "Τα υπόλοιπα έγκυρα αρχεία παραμένουν στην ουρά. Ελέγξτε αυτά τα αρχεία και προσθέστε τα ξανά."
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1080
-msgid "Some files could not be added"
+msgid "Some Files Could Not Be Added"
 msgstr "Δεν ήταν δυνατή η προσθήκη ορισμένων αρχείων"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1096
@@ -1302,16 +1301,16 @@ msgid "_Cancel"
 msgstr "_Ακύρωση"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:75
-msgid "_Apply"
+msgid "A_pply"
 msgstr "_Εφαρμογή"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:101
 msgid "Start (seconds)"
-msgstr "Έναρξη (δευτερόλεπτα)"
+msgstr "Αρχή (δευτερόλεπτα)"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:103
 msgid "End (seconds)"
-msgstr "Λήξη (δευτερόλεπτα)"
+msgstr "Τέλος (δευτερόλεπτα)"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:111
 msgid "Move segment up"
@@ -1481,10 +1480,10 @@ msgstr "Ορισμός των ακριβών χρόνων κάθε τμήματ�
 
 #: usr/share/biglinux/audio-converter/app/ui/playback_panel.py:134
 msgid "Zoom"
-msgstr "Εστίαση"
+msgstr "Ζουμ"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:147
-msgid "Adjust to the number of channels"
+msgid "Adjust to the Number of Channels"
 msgstr "Προσαρμογή στον αριθμό καναλιών"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:149
@@ -1524,7 +1523,7 @@ msgid "The original could not be moved to the Trash and was kept."
 msgstr "Δεν ήταν δυνατή η μετακίνηση του αρχικού αρχείου στα απορρίμματα, οπότε διατηρήθηκε."
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:351
-msgid "Delete original files"
+msgid "Delete Original Files"
 msgstr "Διαγραφή αρχικών αρχείων"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:946
@@ -1594,11 +1593,11 @@ msgstr "Διαγραφή χωρίς χρήση των απορριμμάτων"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:247 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:87
 msgid "Very sensitive"
-msgstr "Πολύ ευαίσθητη"
+msgstr "Πολύ ευαίσθητο"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:248 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:88
 msgid "Sensitive"
-msgstr "Ευαίσθητη"
+msgstr "Ευαίσθητο"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:249 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:89
 msgid "Normal"
@@ -1606,11 +1605,11 @@ msgstr "Κανονική"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:250 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:90
 msgid "Strict"
-msgstr "Αυστηρή"
+msgstr "Αυστηρό"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:251 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:91
 msgid "Very strict"
-msgstr "Πολύ αυστηρή"
+msgstr "Πολύ αυστηρό"
 
 #: usr/share/biglinux/audio-converter/app/ui/pause_panel.py:103
 msgid "Sensitive keeps quiet or unusual voices and lets more noise and music through; strict removes more music and may cut faint words."
@@ -1621,5 +1620,5 @@ msgid "Voice detection"
 msgstr "Ανίχνευση φωνής"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:232
-msgid "Audio only when a voice is detected"
-msgstr "Ήχος μόνο όταν ανιχνεύεται φωνή"
+msgid "Only Voices"
+msgstr "Μόνο φωνές"

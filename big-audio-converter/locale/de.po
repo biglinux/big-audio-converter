@@ -83,7 +83,7 @@ msgid "The output codec requires resampling from {rate} Hz to {final_rate} Hz."
 msgstr "Der Ausgabecodec erfordert eine Änderung der Abtastrate von {rate} Hz auf {final_rate} Hz."
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:353
-msgid "Raising the volume may distort. Turn on Standard volume or lower the volume."
+msgid "Raising the volume may distort. Turn on Standard Volume or lower the volume."
 msgstr "Eine höhere Lautstärke kann verzerren. Aktivieren Sie Standardlautstärke oder verringern Sie die Lautstärke."
 
 #: usr/share/biglinux/audio-converter/app/audio/converter.py:359
@@ -279,7 +279,7 @@ msgid "Select a supported noise reduction mode."
 msgstr "Wählen Sie einen unterstützten Modus für die Rauschreduzierung."
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:181
-msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow conversion to 24-bit PCM under Format."
+msgid "FLAC cannot preserve this PCM representation. Choose WAV, or turn on Allow Conversion to 24-Bit PCM under Format."
 msgstr "FLAC kann diese PCM-Darstellung nicht erhalten. Wählen Sie WAV oder schalten Sie unter Format „Konvertierung in 24-Bit-PCM zulassen“ ein."
 
 #: usr/share/biglinux/audio-converter/app/audio/profiles.py:206
@@ -453,7 +453,7 @@ msgid "{quality}, about {size} MB per minute"
 msgstr "{quality}, ca. {size} MB pro Minute"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:92
-msgid "Allow conversion to 24-bit PCM"
+msgid "Allow Conversion to 24-Bit PCM"
 msgstr "Konvertierung in 24-Bit-PCM zulassen"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:116
@@ -504,16 +504,18 @@ msgstr "Qualität"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:195
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:386
-msgid "Cleaning quality"
-msgstr "Reinigungsqualität"
+msgctxt "noise filter quality"
+msgid "Quality"
+msgstr "Qualität"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Better, slower"
-msgstr "Besser, langsamer"
+msgid "High quality"
+msgstr "Hohe Qualität"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:196
-msgid "Faster"
-msgstr "Schneller"
+msgctxt "noise filter quality"
+msgid "Light"
+msgstr "Leicht"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:208
 msgid "Segments"
@@ -552,7 +554,7 @@ msgid "Separate files"
 msgstr "Einzelne Dateien"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:236
-msgid "Join into one file"
+msgid "Join Into One File"
 msgstr "Zu einer Datei zusammenfügen"
 
 # File: big-video-converter/big-video-converter/usr/share/big-video-
@@ -574,7 +576,7 @@ msgstr "Speichern in"
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:261
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:266
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:381
-msgid "Choose output folder"
+msgid "Choose Output Folder"
 msgstr "Ausgabeordner wählen"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:283
@@ -596,7 +598,7 @@ msgid "Sample rate"
 msgstr "Abtastrate"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:304
-msgid "Standard volume"
+msgid "Standard Volume"
 msgstr "Standardlautstärke"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:312
@@ -622,7 +624,7 @@ msgid "Strong"
 msgstr "Stark"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:334
-msgid "Remove pauses"
+msgid "Remove Pauses"
 msgstr "Pausen entfernen"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:339
@@ -736,7 +738,7 @@ msgstr "Mehr Brillanz"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:69
 msgid "Soften 'S' (De-esser)"
-msgstr "S-Laute abmildern (De-Esser)"
+msgstr "S-Laute abschwächen (De-Esser)"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:73
 msgid "Remove Rumble"
@@ -757,8 +759,8 @@ msgid "Equalizer"
 msgstr "Equalizer"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:136
-msgid "Equalizer preset"
-msgstr "Equalizer-Voreinstellung"
+msgid "Equalizer profile"
+msgstr "Equalizer-Profil"
 
 #: usr/share/biglinux/audio-converter/app/ui/equalizer_panel.py:149
 msgid "Close equalizer"
@@ -824,7 +826,7 @@ msgid "Metadata Tags"
 msgstr "Metadaten-Tags"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:40
-msgid "Folder could not be opened"
+msgid "Folder Could Not Be Opened"
 msgstr "Ordner konnte nicht geöffnet werden"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:41
@@ -850,7 +852,7 @@ msgid "Cancelled"
 msgstr "Abgebrochen"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:75
-msgid "Technical details"
+msgid "Technical Details"
 msgstr "Technische Details"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:170
@@ -897,7 +899,7 @@ msgstr[0] "{count} Abschnitt"
 msgstr[1] "{count} Abschnitte"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:396
-msgid "Add audio or video files"
+msgid "Add Audio or Video Files"
 msgstr "Audio- oder Videodateien hinzufügen"
 
 #: usr/share/biglinux/audio-converter/app/ui/file_queue.py:398
@@ -983,7 +985,7 @@ msgid "Settings could not be read and were reset"
 msgstr "Die Einstellungen konnten nicht gelesen werden und wurden zurückgesetzt"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:196
-msgid "Drop to add"
+msgid "Drop to Add"
 msgstr "Zum Hinzufügen ablegen"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:253
@@ -991,15 +993,12 @@ msgstr "Zum Hinzufügen ablegen"
 msgid "Show settings"
 msgstr "Einstellungen anzeigen"
 
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
-#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
-msgid "Clear queue"
-msgstr "Warteschlange leeren"
-
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:311
-msgid "Show help on hover"
+msgid "Show Help on Hover"
 msgstr "Hilfe beim Darüberfahren anzeigen"
 
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:270
+#: usr/share/biglinux/audio-converter/app/ui/main_window.py:277
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:313
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1148
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1154
@@ -1027,8 +1026,8 @@ msgid "Speed"
 msgstr "Geschwindigkeit"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:392
-msgid "Clean voice"
-msgstr "Stimme bereinigen"
+msgid "Clearer Voice"
+msgstr "Klarere Stimme"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:404
 msgid "Adjusted"
@@ -1039,7 +1038,7 @@ msgid "Listen with or without adjustments"
 msgstr "Mit oder ohne Anpassungen anhören"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:418
-msgid "Selection only"
+msgid "Selection Only"
 msgstr "Nur Auswahl"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:429
@@ -1047,11 +1046,11 @@ msgid "Play only selected area"
 msgstr "Nur ausgewählten Bereich abspielen"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:447
-msgid "Reset zoom"
+msgid "Reset Zoom"
 msgstr "Zoom zurücksetzen"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:487
-msgid "Play the next file automatically"
+msgid "Play the Next File Automatically"
 msgstr "Nächste Datei automatisch abspielen"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:503
@@ -1059,7 +1058,7 @@ msgid "Playback"
 msgstr "Wiedergabe"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
-msgid "Audio output"
+msgid "Audio Output"
 msgstr "Audioausgabe"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:512
@@ -1138,7 +1137,7 @@ msgid "Other valid files remain in the queue. Check these files and add them aga
 msgstr "Andere gültige Dateien bleiben in der Warteschlange. Prüfen Sie diese Dateien und fügen Sie sie erneut hinzu."
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1080
-msgid "Some files could not be added"
+msgid "Some Files Could Not Be Added"
 msgstr "Einige Dateien konnten nicht hinzugefügt werden"
 
 #: usr/share/biglinux/audio-converter/app/ui/main_window.py:1096
@@ -1302,12 +1301,12 @@ msgid "_Cancel"
 msgstr "_Abbrechen"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:75
-msgid "_Apply"
+msgid "A_pply"
 msgstr "An_wenden"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:101
 msgid "Start (seconds)"
-msgstr "Start (Sekunden)"
+msgstr "Anfang (Sekunden)"
 
 #: usr/share/biglinux/audio-converter/app/ui/segment_editor.py:103
 msgid "End (seconds)"
@@ -1484,7 +1483,7 @@ msgid "Zoom"
 msgstr "Zoom"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:147
-msgid "Adjust to the number of channels"
+msgid "Adjust to the Number of Channels"
 msgstr "An die Anzahl der Kanäle anpassen"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:149
@@ -1524,7 +1523,7 @@ msgid "The original could not be moved to the Trash and was kept."
 msgstr "Das Original konnte nicht in den Papierkorb verschoben werden und wurde behalten."
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:351
-msgid "Delete original files"
+msgid "Delete Original Files"
 msgstr "Originaldateien löschen"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:946
@@ -1618,8 +1617,8 @@ msgstr "Bei „Empfindlich“ bleiben leise oder ungewöhnliche Stimmen erhalten
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:263 usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:267 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:108 usr/share/biglinux/audio-converter/app/ui/pause_panel.py:112
 msgid "Voice detection"
-msgstr "Stimmerfassung"
+msgstr "Stimmerkennung"
 
 #: usr/share/biglinux/audio-converter/app/ui/conversion_settings.py:232
-msgid "Audio only when a voice is detected"
-msgstr "Ton nur bei erfasster Stimme"
+msgid "Only Voices"
+msgstr "Nur Stimmen"

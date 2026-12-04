@@ -195,7 +195,7 @@ class MainWindow(
         # Shown over the whole window while files are dragged in.
         self.drop_overlay = Adw.StatusPage(
             icon_name="list-add-symbolic",
-            title=_("Drop to add"),
+            title=_("Drop to Add"),
             css_classes=["drop-overlay"],
             can_target=False,
             visible=False,
@@ -277,14 +277,14 @@ class MainWindow(
         self.queue_info = Gtk.Box(spacing=4, valign=Gtk.Align.CENTER)
         self.clear_queue_button = Gtk.Button(
             child=Adw.ButtonContent(
-                icon_name="edit-clear-all-symbolic", label=_("Clear queue")
+                icon_name="edit-clear-all-symbolic", label=_("Clear Queue")
             ),
             action_name="win.clear-queue",
             css_classes=["flat"],
             visible=False,
         )
         self.clear_queue_button.update_property(
-            [Gtk.AccessibleProperty.LABEL], [_("Clear queue")]
+            [Gtk.AccessibleProperty.LABEL], [_("Clear Queue")]
         )
         self.queue_info.append(self.clear_queue_button)
         self.queue_label = Gtk.Label(
@@ -319,7 +319,7 @@ class MainWindow(
         menu = Gio.Menu()
         menu.append_section(_("Playback"), self.playback_menu_section())
         options_section = Gio.Menu()
-        options_section.append(_("Show help on hover"), "app.toggle-tips")
+        options_section.append(_("Show Help on Hover"), "app.toggle-tips")
         options_section.append(_("Delete Without Using the Trash"), "app.skip-trash")
         menu.append_section(None, options_section)
         queue_section = Gio.Menu()
@@ -655,7 +655,7 @@ class MainWindow(
         )
         if self._probe_error_dialog is None:
             self._probe_error_dialog = Adw.AlertDialog(
-                heading=_("Some files could not be added"), body=body
+                heading=_("Some Files Could Not Be Added"), body=body
             )
             self._probe_error_dialog.add_response("ok", _("OK"))
             self._probe_error_dialog.connect(
