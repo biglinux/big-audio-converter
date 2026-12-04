@@ -114,7 +114,11 @@ class Application(Adw.Application):
         self.do_open(files, len(files), "")
         paths = [file.get_path() for file in files if file.get_path()]
         win = self._main_window
-        if segments is not None and win is not None:
+        if segments is not None and win is not None and paths:
+            # The option names the cuts to keep, whatever an open window was
+            # set to do with its own marks; set before the marks arrive, so
+            # selection playback sees both at once.
+            win.set_removes_marked(False)
             tracks = win.file_queue.track_metadata
             for path in paths:
                 # A multi-track file already queued is listed as its tracks;

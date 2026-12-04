@@ -455,3 +455,39 @@ def test_skip_trash_menu_deletes_from_row(window, audio):
     finally:
         action.change_state(GLib.Variant.new_boolean(False))
     assert (set(trash.iterdir()) if trash.is_dir() else set()) == before
+
+
+def test_handed_segments_are_kept_whatever_the_cut_mode(window, audio, monkeypatch):
+    from gi.repository import Gio, GLib
+
+    app = window.get_application()
+    window.set_removes_marked(True)
+    line = Gio.ApplicationCommandLine(
+        arguments=GLib.Variant(
+            "aay", [b"big-audio-converter\0", str(audio).encode() + b"\0"]
+        ),
+    )
+    options = GLib.VariantDict.new(None)
+    options.insert_value("segments", GLib.Variant("s", "0.5-1.5"))
+    monkeypatch.setattr(line, "get_options_dict", lambda: options)
+
+    assert app.do_command_line(line) == 0
+    assert not window.removes_marked()
+
+
+def test_refused_handoff_keeps_the_cut_mode(window, monkeypatch):
+    from gi.repository import Gio, GLib
+
+    app = window.get_application()
+    window.set_removes_marked(True)
+    line = Gio.ApplicationCommandLine(
+        arguments=GLib.Variant(
+            "aay", [b"big-audio-converter\0", b"bac-test://host/a.wav\0"]
+        ),
+    )
+    options = GLib.VariantDict.new(None)
+    options.insert_value("segments", GLib.Variant("s", "0.5-1.5"))
+    monkeypatch.setattr(line, "get_options_dict", lambda: options)
+
+    assert app.do_command_line(line) == 0
+    assert window.removes_marked()
