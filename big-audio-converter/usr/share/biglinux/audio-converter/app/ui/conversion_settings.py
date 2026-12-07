@@ -1,7 +1,6 @@
 """The window's conversion settings: rows, their saved values and effects."""
 
 import gettext
-import locale
 import logging
 import math
 import weakref
@@ -16,6 +15,7 @@ from gi.repository import Adw, GLib, Gtk
 
 from app.audio.pauses import DEFAULT_VOICE_SENSITIVITY, PAUSE_LENGTHS
 from app.audio.profiles import BITRATES, SAMPLE_RATES
+from app.numbers import format_decimal
 from app.ui.effect_cards import (
     ChoiceRow,
     SettingRow,
@@ -59,7 +59,7 @@ def quality_labels(format_name, bitrates):
     for bitrate in bitrates:
         kbps = int(bitrate.rstrip("k"))
         word = words[table.get(kbps, "best")]
-        megabytes = locale.format_string("%.1f", kbps * 60 / 8 / 1000)
+        megabytes = format_decimal(kbps * 60 / 8 / 1000)
         # The bitrate names each choice: neighboring ones share a word.
         entries.append(
             f"{kbps} kbps — "

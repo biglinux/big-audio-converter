@@ -29,8 +29,13 @@ from app.audio.player import AudioPlayer
 from app.audio.process import MediaError
 from app.audio.profiles import discover_noise_plugins
 from app.config import AppConfig
+from app.numbers import remember_decimal_point
 from app.ui.main_window import MainWindow
 from gi.repository import Adw, Gdk, Gio, GLib, Gtk
+
+# Below the GTK import, which sets the whole locale from the environment again.
+remember_decimal_point()
+locale.setlocale(locale.LC_NUMERIC, "C")
 
 APP_NAME = "Big Audio Converter"
 # The package writes its version here; a source checkout has none.
