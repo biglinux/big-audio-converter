@@ -1,16 +1,19 @@
 /* Loaded once for the whole application (main.py, do_startup). */
 
-.sidebar { background-color: @sidebar_bg_color; }
 .playback-controls { padding: 6px 10px; }
-/* The queue side is one light surface, set apart from the sidebar. */
-.queue-pane { background-color: @window_bg_color; color: @window_fg_color; }
-/* A player stays dark in both themes, matching the waveform's own
-   background; flat controls follow currentColor. */
-.playback-panel { background-color: #1c1c21; color: rgba(255, 255, 255, 0.87); }
+/* The queue side is the window's own surface, set apart from the sidebar;
+   painting it again would hide the window's translucency. */
+.queue-pane { color: var(--window-fg-color); }
+/* A player stays dark in both themes, in the window's hue; the waveform
+   draws on it and flat controls follow currentColor. */
+.playback-panel {
+    background-color: color-mix(in srgb, var(--window-bg-color) 10%, #141417);
+    color: rgba(255, 255, 255, 0.87);
+}
 .playback-panel frame { border-color: rgba(255, 255, 255, 0.08); }
-/* The waveform and seek bar draw in their CSS color, a light blue readable
-   on the dark strip and apart from the marked parts' blocks. */
-.waveform, .seekbar { color: #4da6ff; }
+/* The waveform and seek bar draw in their CSS color: the theme's blue, lit
+   to read on the dark strip and under a cut part's red at 3:1. */
+.waveform, .seekbar { color: color-mix(in srgb, var(--blue-1) 60%, white); }
 .playback-controls .play-button { min-width: 42px; min-height: 42px; }
 .playback-controls button:checked {
     background-color: alpha(@accent_bg_color, 0.55);
